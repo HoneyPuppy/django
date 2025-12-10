@@ -1,0 +1,16 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+# Python 관련 (가상환경, 컴파일된 파일 등)
+*.pyc
+__pycache__/
+myvenv/
+venv/
+env/
+
+# Django 관련 (데이터베이스, 정적 파일 모음 등)
+db.sqlite3
+/static/
+/media/
+
+# IDE 설정 파일 (VS Code, PyCharm 등)
+.vscode/
+.idea/
